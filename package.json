@@ -21,6 +21,9 @@
     "googleapis": "^140.0.1",
     "twilio": "^5.2.2"
   },
+  "engines": {
+    "node": "20.x"
+  },
   "devDependencies": {
     "autoprefixer": "^10.0.1",
     "postcss": "^8",

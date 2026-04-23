@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #FAF9F6;
+  --sage:  #4F5D4C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: #2c2c2c;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Belo-inspired sphere decorations ── */
+.sphere-chrome {
+  background: radial-gradient(
+    circle at 33% 28%,
+    #f4f4f4 0%,
+    #d8d8d8 28%,
+    #a8a8a8 58%,
+    #787878 82%,
+    #585858 100%
+  );
+  border-radius: 50%;
+  box-shadow:
+    inset -4px -4px 14px rgba(0, 0, 0, 0.30),
+    inset  3px  3px  8px rgba(255, 255, 255, 0.55),
+    4px 6px 20px rgba(0, 0, 0, 0.14);
+}
+
+.sphere-lavender {
+  background: radial-gradient(
+    circle at 38% 32%,
+    #e4d8f8 0%,
+    #c4b0ec 35%,
+    #a490d4 65%,
+    #8470bc 100%
+  );
+  border-radius: 50%;
+  opacity: 0.82;
+  box-shadow:
+    inset -3px -3px 10px rgba(0, 0, 0, 0.20),
+    inset  2px  2px  6px rgba(255, 255, 255, 0.38),
+    3px 5px 16px rgba(110, 80, 190, 0.24);
+}
+
+/* Custom range slider */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: #e6ede5;
+  border-radius: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #4F5D4C;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(79, 93, 76, 0.35);
+  transition: box-shadow 0.15s ease;
+}
+
+input[type='range']::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 16px rgba(79, 93, 76, 0.5);
+}
+
+input[type='range']::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #4F5D4C;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 10px rgba(79, 93, 76, 0.35);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar       { width: 5px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: #cddacb; border-radius: 3px; }
+
+/* Prevent layout shift on dropdown open */
+.dropdown-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
